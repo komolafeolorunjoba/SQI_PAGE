@@ -1,0 +1,28 @@
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.img{
+ 
+    display: flex;
+
+}
+.head{
+font-size: 60px;
+}
+.text p{
+    margin-top:25px;
+    font-size:18px;
+    display: flex;
+}
+.btn{
+    margin-top:30px;
+    background:rgb(7, 25, 89);
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:18px;
+    border-radius:10px;
+}
